@@ -17,19 +17,15 @@ import quercetinZincElderberryDrLexMoss from '../assets/products/quercetin-zinc-
 import Omega3FishOil from '../assets/products/Omega-3 Fish Oil.jpg';
 import PremiumProbioticSupplement300BillionCFU from '../assets/products/Premium Probiotic Supplement 300 Billion CFU.jpg';
 
-// Imagens auxiliares ou faltantes
+// Imagens adicionais
 import sadoerPrincipal from '../assets/products/1788778068208.jpg';
 import perfectWaveBodyLotion from '../assets/products/1788778147520.jpg';
 import styxVitaminaEBodyLotion from '../assets/products/1788001290194.jpg';
-import royalParyaBodyLotion from '../assets/products/royal-parya (2).jpg';
 
 export const PRODUCT_PHOTOS = {
-  // SADOER
   kojicAcidSadoer,
   arbutinSadoer,
   glutathioneSadoer,
-
-  // Outros produtos
   goatMilkKormesic,
   propolisMintSadoer,
   gingerSpearmintSadoer,
@@ -44,23 +40,16 @@ export const PRODUCT_PHOTOS = {
   quercetinZincElderberryDrLexMoss,
   Omega3FishOil,
   PremiumProbioticSupplement300BillionCFU,
+  sadoerPrincipal,
   perfectWaveBodyLotion,
-  styxVitaminaEBodyLotion,
-  royalParyaBodyLotion
+  styxVitaminaEBodyLotion
 };
 
-/**
- * Obtém a fotografia através da photoKey.
- */
 export function getProductPhoto(photoKey) {
   if (!photoKey) return null;
-
   return PRODUCT_PHOTOS[photoKey] || null;
 }
 
-/**
- * Verifica se existe fotografia para determinada photoKey.
- */
 export function hasProductPhoto(photoKey) {
   return Boolean(getProductPhoto(photoKey));
 }

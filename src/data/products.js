@@ -237,8 +237,6 @@ export const PRODUCTS = [
 },
 
 {
-  id: 'p21',
- {
   id: 'p19',
   name: 'Creme Dental Própolis & Menta',
   category: 'oral',
@@ -250,29 +248,17 @@ export const PRODUCTS = [
   price: 210,
   oldPrice: null,
   rating: 5.0,
-  {
-    id: 'p19',
-    name: 'Creme Dental Própolis & Menta',
-    category: 'oral',
-    type: 'cosmetico',
-    segment: 'beleza',
-    variant: 'pump',
-    tone: 'ochre',
-    photo: 'propolisMintSadoer',
-    price: 210,
-    oldPrice: null,
-    rating: 5.0,
-    reviews: 8,
-    tag: null,
-    desc: 'Creme dental multi-efeito com própolis e menta, para uma limpeza profunda e sensação de frescura duradoura.',
-    benefits: [
-      'Limpeza profunda multi-efeito',
-      'Ajuda a remover manchas superficiais',
-      'Sensação de frescura duradoura'
-    ],
-    ingredients: 'Água, Sílica, Extrato de Própolis, Mentol, Fluoreto de Sódio.',
-    stock: true
-  },
+  reviews: 8,
+  tag: null,
+  desc: 'Creme dental multi-efeito com própolis e menta, para uma limpeza profunda e sensação de frescura duradoura.',
+  benefits: [
+    'Limpeza profunda multi-efeito',
+    'Ajuda a remover manchas superficiais',
+    'Sensação de frescura duradoura'
+  ],
+  ingredients: 'Água, Sílica, Extrato de Própolis, Mentol, Fluoreto de Sódio.',
+  stock: true
+},
   {
     id: 'p20',
     name: 'Creme Dental Gengibre & Hortelã',
@@ -344,21 +330,29 @@ export const PRODUCTS = [
     storage: "Conservar em local fresco, seco e ao abrigo da luz solar direta. Mantenha a bisnaga firmemente fechada após o uso.", 
     stock: true 
   },
-  reviews: 8,
-  tag: null,
-
-  desc: 'Creme dental multi-efeito com própolis e menta, para uma limpeza profunda e sensação de frescura duradoura.',
-
-  benefits: [
-    'Limpeza profunda multi-efeito',
-    'Ajuda a remover manchas superficiais',
-    'Sensação de frescura duradoura'
-  ],
-
-  ingredients: 'Água, Sílica, Extrato de Própolis, Mentol, Fluoreto de Sódio.',
-
-  stock: true
-},
+  {
+    id: 'p19',
+    name: 'Creme Dental Própolis & Menta',
+    category: 'oral',
+    type: 'cosmetico',
+    segment: 'beleza',
+    variant: 'pump',
+    tone: 'ochre',
+    photo: 'propolisMintSadoer',
+    price: 210,
+    oldPrice: null,
+    rating: 5.0,
+    reviews: 8,
+    tag: null,
+    desc: 'Creme dental multi-efeito com própolis e menta, para uma limpeza profunda e sensação de frescura duradoura.',
+    benefits: [
+      'Limpeza profunda multi-efeito',
+      'Ajuda a remover manchas superficiais',
+      'Sensação de frescura duradoura'
+    ],
+    ingredients: 'Água, Sílica, Extrato de Própolis, Mentol, Fluoreto de Sódio.',
+    stock: true
+  },
 
 {
   id: 'p20',
@@ -414,8 +408,8 @@ export const PRODUCTS = [
   ingredients: 'Água, Sílica, Sal Marinho, Bicarbonato de Sódio, Fluoreto de Sódio.',
 
   stock: true
-}
-}
+},
+  {
   "id": "p22", 
   "name": "Kórmesic Acne 2.5% Benzoyl Peroxide Cream", 
   "category": "cremes", 
@@ -570,7 +564,56 @@ export const PRODUCTS = [
   "warnings": "Não exceder a dose diária recomendada. Se estiver grávida, a amamentar, a tomar medicação ou se tiver alguma condição médica crônica, consulte o seu médico antes de usar. Mantenha fora do alcance de crianças.",
   "storage": "Conservar em local fresco e seco, ao abrigo da luz solar direta. Manter o frasco bem fechado. Verifique o rótulo para confirmar se necessita de refrigeração após aberto.", 
   "stock": true 
-}
+},
+  {
+    id: 'p20',
+    name: 'Perfect Wave Body Lotion',
+    category: 'body',
+    type: 'cosmetico',
+    segment: 'beleza',
+    variant: '200ml',
+    tone: 'blue',
+    photo: 'perfectWaveBodyLotion',
+    price: 350,
+    oldPrice: null,
+    rating: 5.0,
+    reviews: 0,
+    tag: null,
+    desc: 'Loção corporal Perfect Wave, 200 ml, para hidratação e cuidado diário da pele.'
+  },
+  {
+    id: 'p21',
+    name: 'Styx Body Lotion Vitamina E',
+    category: 'body',
+    type: 'cosmetico',
+    segment: 'beleza',
+    variant: '200ml',
+    tone: 'white-blue',
+    photo: 'styxVitaminaEBodyLotion',
+    price: 350,
+    oldPrice: null,
+    rating: 5.0,
+    reviews: 0,
+    tag: null,
+    desc: 'Loção corporal Styx com Vitamina E, 200 ml, para cuidado e hidratação diária da pele.'
+  },
+  {
+    id: 'p22',
+    name: 'Royal Parya Body Lotion Rich Nourishing',
+    category: 'body',
+    type: 'cosmetico',
+    segment: 'beleza',
+    variant: '250ml',
+    tone: 'white-blue',
+    photo: 'royalParya',
+    price: 350,
+    oldPrice: null,
+    rating: 5.0,
+    reviews: 0,
+    tag: null,
+    desc: 'Loção corporal Royal Parya Rich Nourishing, 250 ml, com fórmula nutritiva para o cuidado diário da pele.'
+  },
+
   {
     id: 'p20',
     name: 'Perfect Wave Body Lotion',
@@ -613,7 +656,7 @@ export const PRODUCTS = [
     segment: 'beleza',
     variant: '250ml',
     tone: 'white-blue',
-    photo: 'royalParyaBodyLotion',
+    photo: 'royalParya',
     price: 350,
     oldPrice: null,
     rating: 5.0,

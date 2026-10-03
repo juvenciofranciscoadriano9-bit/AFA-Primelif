@@ -511,7 +511,7 @@ function Footer({ goTo }) {
 
 /* ============================== PRODUCT CARD ============================== */
 /* memo() evita re-renderizações desnecessárias em grelhas grandes (eficiência). */
-function ProductVisual({ product, className = 'w-full h-full object-contain', fallbackClassName = 'w-32 h-36 md:w-36 md:h-40', loading = 'lazy', uidPrefix = 'product' }) {
+function ProductVisual({ product, className = 'w-full h-full', fallbackClassName = 'w-32 h-36 md:w-36 md:h-40', loading = 'lazy', uidPrefix = 'product' }) {
   const [failed, setFailed] = useState(false);
   const photo = getProductPhoto(product.photo);
 
@@ -520,7 +520,7 @@ function ProductVisual({ product, className = 'w-full h-full object-contain', fa
       <img
         src={photo}
         alt={product.name}
-        className={className}
+        className={`${className} object-contain`}
         loading={loading}
         onError={() => setFailed(true)}
       />
