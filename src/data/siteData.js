@@ -1,4 +1,5 @@
 import { Leaf, ShieldCheck, Truck, Headphones } from 'lucide-react';
+import { PRODUCTS } from './products.js';
 
 export const CATEGORIES = [
   { id: 'cremes', segment: 'beleza', name: 'Cremes', desc: 'Hidratação profunda para o dia a dia', variant: 'jar', tone: 'olive' },
@@ -13,6 +14,10 @@ export const CATEGORIES = [
   { id: 'bem-estar', segment: 'saude', name: 'Bem-estar', desc: 'Suplementos para equilíbrio do dia a dia', variant: 'bottle', tone: 'ochre' },
   { id: 'energia', segment: 'saude', name: 'Energia & Recuperação', desc: 'Apoio nutricional para desempenho físico', variant: 'bottle', tone: 'rose' },
 ];
+
+/* Categorias que já têm pelo menos 1 produto. As restantes (Séruns, Óleos, Kits, Proteínas…) ficam
+   escondidas da loja até haver produtos — aparecem sozinhas quando adicionar o primeiro. */
+export const ACTIVE_CATEGORIES = CATEGORIES.filter((c) => PRODUCTS.some((p) => p.category === c.id));
 
 export const REVIEWS = [
   { name: 'Ana Machava', initials: 'AM', rating: 5, comment: 'A minha pele nunca esteve tão hidratada. Os produtos são leves e o aroma é maravilhoso.', tone: 'olive' },

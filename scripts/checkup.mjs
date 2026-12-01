@@ -118,3 +118,22 @@ const importedFilesSet = new Set(importsList.map(i => i.fileRel));
 physicalFiles.filter(f => !importedFilesSet.has(f)).forEach(f => console.log(' Unimported file:', f));
 
 
+
+/* ---------- 10. CATEGORIAS, SEGMENTOS, TONS E ILUSTRAÇÕES (acrescentado na revisão) ---------- */
+const siteDataText = fs.readFileSync(path.join(root, 'src', 'data', 'siteData.js'), 'utf8');
+const catSegment = new Map([...siteDataText.matchAll(/\{\s*id:\s*'([^']+)',\s*segment:\s*'([^']+)'/g)].map((m) => [m[1], m[2]]));
+const validTones = new Set(['olive', 'ochre', 'rose', 'ink']);
+const validArt = new Set(['jar', 'dropper', 'pump', 'bottle', 'kit']);
+const dataProblems = [];
+for (const p of PRODUCTS) {
+  const parts = [[p.id, p, p]].concat((p.variants || []).map((v) => [`${p.id} > ${v.id}`, v, { ...p, ...v }]));
+  for (const [label, , m] of parts) {
+    if (!catSegment.has(m.category)) dataProblems.push(`${label}: categoria '${m.category}' não existe em CATEGORIES (siteData.js)`);
+    else if (catSegment.get(m.category) !== m.segment) dataProblems.push(`${label}: segmento '${m.segment}' não corresponde ao da categoria '${m.category}' (${catSegment.get(m.category)})`);
+    if (!validTones.has(m.tone)) dataProblems.push(`${label}: tom '${m.tone}' inválido (use ${[...validTones].join('/')})`);
+    if (!validArt.has(m.variant)) dataProblems.push(`${label}: variant '${m.variant}' sem ilustração (use ${[...validArt].join('/')})`);
+    if (typeof m.price !== 'number' || m.price <= 0) dataProblems.push(`${label}: preço inválido`);
+  }
+}
+console.log('\n=== 10. CATEGORIAS / SEGMENTOS / TONS ===', dataProblems.length ? dataProblems : 'OK');
+if (dataProblems.length) process.exitCode = 1;

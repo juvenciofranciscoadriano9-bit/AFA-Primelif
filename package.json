@@ -1,4 +1,4 @@
- {
+{
   "name": "AFA-Primelif",
   "private": true,
   "version": "1.0.0",
@@ -9,6 +9,7 @@
     "build": "vite build",
     "preview": "vite preview",
     "audit:images": "node scripts/audit-product-images.mjs",
+    "checkup": "node scripts/checkup.mjs",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist"
   },

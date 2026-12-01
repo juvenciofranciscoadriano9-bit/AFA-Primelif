@@ -12,4 +12,8 @@ export const TONES = {
 
 export const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-export const PHONE_MZ_RE = /^(?:\+258|258)?\s?8[2-7]\d\s?\d{3}\s?\d{3}$/;
+/* Telemóvel de Moçambique: 9 dígitos começados por 82–87, com +258/258 opcional.
+   ATENÇÃO: aplicar sempre sobre o número JÁ SEM espaços/hífenes/pontos
+   (use normalizePhone() de utils/validators.js). A versão antiga testava o texto com espaços
+   e rejeitava o próprio exemplo "84 123 4567" mostrado no formulário. */
+export const PHONE_MZ_RE = /^(?:\+?258)?8[2-7]\d{7}$/;

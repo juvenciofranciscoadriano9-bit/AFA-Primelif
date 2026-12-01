@@ -10,7 +10,13 @@ const photosSource = fs.readFileSync(photosFile, 'utf8');
 const productsSource = fs.readFileSync(productsFile, 'utf8');
 
 const imports = [...photosSource.matchAll(/import\s+([A-Za-z0-9_]+)\s+from\s+['"]\.\.\/assets\/products\/([^'"]+)['"];?/g)];
-const photoKeys = [...photosSource.matchAll(/^\s{2}([A-Za-z0-9_]+):\s*([A-Za-z0-9_]+),?\s*$/gm)].map((m) => ({ key: m[1], variable: m[2] }));
+const photoKeys = [...photosSource.matchAll(/^\s*(?:([A-Za-z0-9_]+)\s*:\s*([A-Za-z0-9_]+)|([A-Za-z0-9_]+))\s*,?\s*$/gm)]
+  .map((m) => {
+    const key = m[1] ?? m[3];
+    const variable = m[2] ?? m[3];
+    return { key, variable };
+  })
+  .filter((entry) => entry.key && entry.variable);
 const productPhotos = [...productsSource.matchAll(/photo:\s*['"]([^'"]+)['"]/g)].map((m) => m[1]);
 
 const errors = [];

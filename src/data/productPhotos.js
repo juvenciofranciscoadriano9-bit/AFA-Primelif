@@ -20,29 +20,29 @@ import PremiumProbioticSupplement300BillionCFU from '../assets/products/Premium 
 // Imagens adicionais
 import sadoerPrincipal from '../assets/products/1788778068208.jpg';
 import perfectWaveBodyLotion from '../assets/products/1788778147520.jpg';
-import styxVitaminaEBodyLotion from '../assets/products/1788001290194.jpg';
+import styxVitaminaEBodyLotion from '../assets/products/styx-vitamina-e.jpg';
 
 export const PRODUCT_PHOTOS = {
-  kojicAcidSadoer,
-  arbutinSadoer,
-  glutathioneSadoer,
-  goatMilkKormesic,
-  propolisMintSadoer,
-  gingerSpearmintSadoer,
-  seaSaltBakingSoda,
-  lineOneVitaminC,
-  multivitaminWomenLineOne,
-  acneBenzoylKormesic,
-  royalParya,
-  calciumD3Tahoe,
-  calciumMagnesiumZincNewLeaf,
-  spirulinaChlorellaVitalVibe,
-  quercetinZincElderberryDrLexMoss,
-  Omega3FishOil,
-  PremiumProbioticSupplement300BillionCFU,
-  sadoerPrincipal,
-  perfectWaveBodyLotion,
-  styxVitaminaEBodyLotion
+  kojicAcidSadoer: kojicAcidSadoer,
+  arbutinSadoer: arbutinSadoer,
+  glutathioneSadoer: glutathioneSadoer,
+  goatMilkKormesic: goatMilkKormesic,
+  propolisMintSadoer: propolisMintSadoer,
+  gingerSpearmintSadoer: gingerSpearmintSadoer,
+  seaSaltBakingSoda: seaSaltBakingSoda,
+  lineOneVitaminC: lineOneVitaminC,
+  multivitaminWomenLineOne: multivitaminWomenLineOne,
+  acneBenzoylKormesic: acneBenzoylKormesic,
+  royalParya: royalParya,
+  calciumD3Tahoe: calciumD3Tahoe,
+  calciumMagnesiumZincNewLeaf: calciumMagnesiumZincNewLeaf,
+  spirulinaChlorellaVitalVibe: spirulinaChlorellaVitalVibe,
+  quercetinZincElderberryDrLexMoss: quercetinZincElderberryDrLexMoss,
+  Omega3FishOil: Omega3FishOil,
+  PremiumProbioticSupplement300BillionCFU: PremiumProbioticSupplement300BillionCFU,
+  sadoerPrincipal: sadoerPrincipal,
+  perfectWaveBodyLotion: perfectWaveBodyLotion,
+  styxVitaminaEBodyLotion: styxVitaminaEBodyLotion
 };
 
 export function getProductPhoto(photoKey) {
