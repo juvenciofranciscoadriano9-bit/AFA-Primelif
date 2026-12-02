@@ -1,4 +1,4 @@
-/* Imagens de banner das categorias (já preparadas, ainda NÃO usadas no site).
+      /* Imagens de banner das categorias (já preparadas, ainda NÃO usadas no site).
    Só existem 4 ficheiros em src/assets/categories — o ficheiro antigo importava 10 imagens que não existiam
    (cremes.jpg, seruns.jpg…), o que partiria a compilação no dia em que alguém o importasse.
    As chaves são os ids de CATEGORIES (src/data/siteData.js). Para usar numa categoria:

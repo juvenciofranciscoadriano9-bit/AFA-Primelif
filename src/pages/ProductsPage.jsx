@@ -51,8 +51,8 @@ export function ProductsPage({ goTo, onAdd, onToggleFav, favorites, onOpen, init
       const matchesPrice =
         priceRange === 'all' ||
         (priceRange === 'low' && p.price < 700) ||
-        (priceRange === 'mid' && p.price >= 700 && p.price <= 1200) ||
-        (priceRange === 'high' && p.price > 1200);
+        (priceRange === 'mid' && p.price >= 700 && p.price <= 1500) ||
+        (priceRange === 'high' && p.price > 1500);
       return matchesSegment && matchesCategory && matchesSearch && matchesPrice && matchesFavorite;
     });
     if (sortBy === 'price-asc') list = [...list].sort((a, b) => a.price - b.price);
@@ -102,8 +102,8 @@ export function ProductsPage({ goTo, onAdd, onToggleFav, favorites, onOpen, init
           <select value={priceRange} onChange={(e) => setPriceRange(e.target.value)} className="input-field py-2 text-sm w-auto">
             <option value="all">Todos os preços</option>
             <option value="low">Até 700 MT</option>
-            <option value="mid">700 MT – 1.200 MT</option>
-            <option value="high">Acima de 1.200 MT</option>
+            <option value="mid">700 MT – 1.500 MT</option>
+            <option value="high">Acima de 1.500 MT</option>
           </select>
         </div>
         <div className="flex items-center gap-2">
